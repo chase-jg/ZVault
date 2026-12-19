@@ -4,6 +4,10 @@ ZVault 是一款中文桌面密码管理器，支持账号、密码、动态验�
 
 **[下载 Windows x64 便携版](https://github.com/chase-jg/ZVault/releases/latest/download/ZVault-win-x64.zip)** · [版本说明与 SHA-256](https://github.com/chase-jg/ZVault/releases/latest) · [macOS 源码](mac/)
 
+**macOS 预览版** · [Apple Silicon（M 系列）](https://github.com/chase-jg/ZVault/releases/latest/download/ZVault-macOS-arm64.zip) · [Intel](https://github.com/chase-jg/ZVault/releases/latest/download/ZVault-macOS-x64.zip)
+
+在「关于本机」中查看芯片型号。解压后将 `ZVault.app` 拖到「应用程序」。仅有本地临时签名，未经 Apple 公证或真机验证，macOS 可能阻止启动。请先用模拟数据试用。
+
 ![Windows 版账号详情，使用模拟数据](docs/accounts.png)
 
 ## 首次使用

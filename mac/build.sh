@@ -12,7 +12,7 @@ app="$out/ZVault.app"
 bin="$app/Contents/MacOS"
 res="$app/Contents/Resources"
 mkdir -p "$bin" "$res"
-dotnet publish mac/ZVault.Mac.csproj -c Release -r "$rid" --self-contained true -p:DebugType=None -o "$bin"
+dotnet publish mac/ZVault.Mac.csproj -c Release -r "$rid" --self-contained true -p:DebugType=None -p:PublishSingleFile=true -o "$bin"
 chmod +x "$bin/ZVault"
 cat > "$app/Contents/Info.plist" <<'PLIST'
 <?xml version="1.0" encoding="UTF-8"?>
