@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <ApplicationIcon>Assets/ZVault.ico</ApplicationIcon>
+    <Version>1.0.0</Version>
+    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>
+    <DefineConstants Condition="'$(VaultTests)'=='true'">$(DefineConstants);TEST</DefineConstants>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="src/*.cs" />
+    <EmbeddedResource Include="Assets/logo.png" LogicalName="logo.png" />
+    <EmbeddedResource Include="Assets/cover.png" LogicalName="cover.png" />
+  </ItemGroup>
+</Project>
